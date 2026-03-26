@@ -4,3 +4,9 @@ services:
   lab:
     image: ubuntu:22.04
     command: sleep infinity
+
+    deploy:
+      resources:
+        limits:
+          cpus: '0.50'
+          memory: '512M'
